@@ -100,5 +100,5 @@ GROUP BY canal
 ORDER BY total_canal DESC;
 GO
 
--- Hallazgo: La 1ra Quincena de Marzo facturó $3.620,00 frente a $2.824,00 de la 2da Quincena, concentrando el 56,2% de los ingresos del período.
+-- Hallazgo: La 1ra Quincena de Marzo facturó $3.620,00 frente a $2.824,00 de la 2da Quincena, concentrando el 56,18% de los ingresos del período.
 
